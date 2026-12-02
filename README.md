@@ -20,7 +20,7 @@ real-world autonomy across tasks, environments and robot bodies.
   - [Humanoid, mobile and research robot platforms](#humanoid-mobile-and-research-robot-platforms)
   - [Manipulation and industrial robot software](#manipulation-and-industrial-robot-software)
   - [Field, agricultural, aerial and marine robotics](#field-agricultural-aerial-and-marine-robotics)
-- [Source notes](#source-notes) · [Contributing](#contributing)
+- [Source notes](#source-notes) · [Contributing](#contributing) · [License](#license)
 
 ## Scope and reading guide
 
@@ -269,3 +269,9 @@ Edit this README directly; keep the directory in this single file.
 - Add code, model or dataset links only after checking the actual artifact and
   its terms. A GitHub link alone does not establish an open-source license or
   reproducible result.
+
+## License
+
+The original directory content in this repository is licensed under the
+[MIT License](LICENSE). Linked datasets, software, models and other third-party
+materials retain their respective publishers' licenses and access conditions.
