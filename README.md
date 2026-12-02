@@ -13,15 +13,15 @@ startups and established businesses. Entries can have overlapping affiliations.
 - [Research institutes](#research-institutes-and-their-robotics-programs) — 5
 - [Robotics startups and companies](#robotics-startups-and-companies) — 23
 
-Focus descriptions summarize linked official sources. The final column gives our
-interpretation of relevance to our mission. **Overview** means an official overview
+Focus descriptions summarize linked official sources. The final column gives an editorial
+interpretation of research relevance. **Overview** means an official overview
 was screened; **excerpt** means selected official passages were inspected.
 These are research leads, not independent verification of AGI, RSI, performance
 or reproducibility. [Source notes](#source-notes) record inspection limits.
 
 ## Industry and open robotics research teams
 
-| Organization · official site | Parent / institution | Focus · primary source | Why follow for our mission (interpretation) |
+| Organization · official site | Parent / institution | Focus · primary source | Research relevance (interpretation) |
 |---|---|---|---|
 | [Amazon Robotics research](<https://www.amazon.science/research-areas/robotics>) | Amazon | Robotic manipulation, learning and deployed autonomy. ([overview](<https://www.amazon.science/research-areas/robotics>)) | Learn from evaluation and experience collection at operational scale. |
 | [Anthropic robotics research](<https://www.anthropic.com/>) | Anthropic | General-purpose language models connected to robot control tools. ([overview](<https://www.anthropic.com/research/claude-plays-robotics>)) | Separate model reasoning from controller/tool capability when evaluating improvement. |
@@ -34,7 +34,7 @@ or reproducibility. [Source notes](#source-notes) record inspection limits.
 
 ## University labs, groups and centers
 
-| Organization · official site | Parent / institution | Focus · primary source | Why follow for our mission (interpretation) |
+| Organization · official site | Parent / institution | Focus · primary source | Research relevance (interpretation) |
 |---|---|---|---|
 | [Berkeley AUTOLAB](<https://autolab.berkeley.edu/>) | University of California, Berkeley | Robot learning, manipulation and automation. ([overview](<https://autolab.berkeley.edu/>)) | Study reliable manipulation and data-driven physical evaluation. |
 | [Berkeley Robot Learning Lab](<https://rll.berkeley.edu/>) | University of California, Berkeley | Robot learning, reinforcement learning and generalizable skills. ([overview](<https://rll.berkeley.edu/>)) | A central source for policy acquisition, offline data and autonomous improvement methods. |
@@ -63,7 +63,7 @@ or reproducibility. [Source notes](#source-notes) record inspection limits.
 
 ## Research institutes and their robotics programs
 
-| Organization · official site | Parent / institution | Focus · primary source | Why follow for our mission (interpretation) |
+| Organization · official site | Parent / institution | Focus · primary source | Research relevance (interpretation) |
 |---|---|---|---|
 | [Allen Institute for AI — embodied AI](<https://allenai.org/>) | Allen Institute for AI | Embodied agents, robot learning and evaluation resources. ([overview](<https://allenai.org/robotics>)) | Study generalization and reproducible embodied-agent evaluation. |
 | [Beijing Academy of Artificial Intelligence — embodied AI](<https://www.baai.ac.cn/>) | Beijing Academy of Artificial Intelligence | AI research including embodied intelligence and robot models. ([excerpt](<https://www.baai.ac.cn/en/research>)) | Track open embodied-model and research infrastructure work. |
@@ -73,7 +73,7 @@ or reproducibility. [Source notes](#source-notes) record inspection limits.
 
 ## Robotics startups and companies
 
-| Organization · official site | Parent / institution | Focus · primary source | Why follow for our mission (interpretation) |
+| Organization · official site | Parent / institution | Focus · primary source | Research relevance (interpretation) |
 |---|---|---|---|
 | [1X](<https://www.1x.tech/>) | Company | Humanoid robotics and household-oriented physical intelligence. ([excerpt](<https://www.1x.tech/discover/1x-world-model-lab>)) | Study real-world data, world models and autonomous household behavior. |
 | [AGIBOT](<https://www.agibot.com/>) | Company | Embodied robot platforms, models and physical applications. ([overview](<https://www.agibot.com/>)) | Track large-scale robot data and general-purpose behavior research. |
@@ -117,4 +117,4 @@ excerpts; it did not audit every paper, codebase, dataset or license.
 - **RobotEra**: Official documentation-center excerpt; the main homepage exposed little text.
 
 To maintain this list, edit this README directly, cite official sources and date
-substantive reviews. Keep source claims separate from our research interpretation.
+substantive reviews. Keep source claims separate from editorial interpretation.
