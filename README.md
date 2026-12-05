@@ -1,5 +1,7 @@
 # Awesome Robot Research Labs and Startups
 
+**Website directory:** [Browse on RoboGoGoGo](https://robogogogo.com/resource/robolabs/).
+
 A curated list of **robot research labs, industry research teams, startups and
 robotics companies**. Topics include robot learning, generalist policies,
 recursive self-improvement (RSI), perception, manipulation, locomotion and
