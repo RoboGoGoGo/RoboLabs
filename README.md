@@ -7,11 +7,11 @@ robotics companies**. Topics include robot learning, generalist policies,
 recursive self-improvement (RSI), perception, manipulation, locomotion and
 real-world autonomy across tasks, environments and robot bodies.
 
-**105 entries · latest source review: 2026-12-02.**
+**108 entries.** Baseline source review: **2026-12-02**; selected research-team and real-robot data sources checked **2026-12-07**.
 
 ## Contents
 
-- [Industry and open robotics research teams](#industry-and-open-robotics-research-teams) — 8
+- [Industry and open robotics research teams](#industry-and-open-robotics-research-teams) — 11
 - [University labs, groups and centers](#university-labs-groups-and-centers) — 46
   - [North America](#north-america) · [Europe](#europe) · [East Asia](#east-asia)
   - [South and Southeast Asia](#south-and-southeast-asia) · [Oceania](#oceania)
@@ -49,11 +49,14 @@ made. [Source notes](#source-notes) describe specific limitations.
 |---|---|---|---|
 | [Amazon Robotics research](<https://www.amazon.science/research-areas/robotics>) | Amazon | Robotic manipulation, learning and deployed autonomy. ([overview](<https://www.amazon.science/research-areas/robotics>)) | Learn from evaluation and experience collection at operational scale. |
 | [Anthropic robotics research](<https://www.anthropic.com/>) | Anthropic | General-purpose language models connected to robot control tools. ([overview](<https://www.anthropic.com/research/claude-plays-robotics>)) | Separate model reasoning from controller/tool capability when evaluating improvement. |
+| [Boden AI](https://www.boden.ai/) | Boden Intelligence | Real-robot learning data and deployment feedback. ([overview](https://www.boden.ai/post/joint-open-source-release-1-000-hours-of-real-world-robot-reinforcement-learning-data-rw-rl-dataset)) | Study collection, intervention and autonomous-rollout data as separate learning signals; inspect the released subset rather than assuming the full announced program is downloadable. |
 | [Google DeepMind Robotics](<https://deepmind.google/models/gemini-robotics/>) | Google DeepMind | Embodied reasoning and vision-language-action models. ([overview](<https://deepmind.google/models/gemini-robotics/>)) | Study reasoning/action separation, generalization and adaptation across robot platforms. |
 | [Hugging Face Robotics / LeRobot](<https://huggingface.co/lerobot>) | Hugging Face | Open robot learning software, models and datasets. ([overview](<https://huggingface.co/lerobot>)) | A practical source of interoperable training components and public data. |
 | [Meta FAIR — embodied learning and world models](<https://ai.meta.com/research/>) | Meta | Predictive world representations and embodied learning. ([overview](<https://ai.meta.com/blog/v-jepa-2-world-model-benchmarks/>)) | Study reusable predictive representations for planning and adaptation. |
+| [Noematrix Lab](https://lab.noematrix.ai/) | Noematrix research team | Robot-agent skill libraries, execution feedback and targeted skill repair. ([overview](https://lab.noematrix.ai/blog/2-roborsi/)) | Examine whether retained execution knowledge improves later tasks under a fixed evaluation budget. |
 | [NVIDIA GEAR](<https://research.nvidia.com/labs/gear/>) | NVIDIA | Generalist embodied agents, robot foundation models and simulation. ([overview](<https://research.nvidia.com/labs/gear/>)) | Reuse research on generalist policies, training data and simulation-based learning. |
 | [OpenAI Robotics](<https://openai.com/>) | OpenAI | General-purpose robotics across model and control stacks. ([overview](<https://openai.com/careers/control-systems-software-engineer-robotics-san-francisco/>)) | Track the stated general-purpose objective and the interface from high-level models to actuators. |
+| [SenseNova robotics](https://github.com/OpenSenseNova/SenseNova-RoboRSI) | SenseTime / OpenSenseNova | Robot-agent models and a public execution/evaluation framework. ([overview](https://github.com/OpenSenseNova/SenseNova-RoboRSI)) | Distinguish VLM reasoning, action tools and reusable experience when assessing improvement. |
 | [Toyota Research Institute — robotics](<https://www.tri.global/>) | Toyota Research Institute | Robot manipulation, behavior learning and general-purpose robots. ([overview](<https://www.tri.global/our-work/robotics>)) | Track manipulation learning and the path from collected experience to reusable behaviors. |
 
 ## University labs, groups and centers
@@ -223,7 +226,9 @@ specialist autonomy also matter to the broader robotics ecosystem.
 
 ## Source notes
 
-Sources were screened on **2026-12-02** at the overview or excerpt level indicated
+The baseline sources were screened on **2026-12-02**; the Boden AI, Noematrix and
+SenseNova entries were checked against their linked primary sources on
+**2026-12-07**. Sources were read at the overview or excerpt level indicated
 in each row. This is not a full review of every paper, codebase, dataset or
 license, and it does not independently confirm deployment or marketing claims.
 An access error, empty JavaScript page or bot challenge was not treated as a
