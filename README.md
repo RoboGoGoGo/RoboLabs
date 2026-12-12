@@ -9,6 +9,8 @@ real-world autonomy across tasks, environments and robot bodies.
 
 **108 entries.** Baseline source review: **2026-12-02**; selected research-team and real-robot data sources checked **2026-12-07**.
 
+**Evaluation tip.** When reviewing a result, look for a public task description, evaluation protocol, trial counts and failure examples. Distinguish a recorded demonstration from an independently repeatable test.
+
 ## Contents
 
 - [Industry and open robotics research teams](#industry-and-open-robotics-research-teams) — 11
