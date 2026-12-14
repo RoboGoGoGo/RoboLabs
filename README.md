@@ -7,13 +7,13 @@ robotics companies**. Topics include robot learning, generalist policies,
 recursive self-improvement (RSI), perception, manipulation, locomotion and
 real-world autonomy across tasks, environments and robot bodies.
 
-**109 entries.** Baseline source review: **2026-12-02**; selected research-team and real-robot data sources checked **2026-12-07**; Niantic Spatial checked **2026-12-14**.
+**110 entries.** Baseline source review: **2026-12-02**; selected research-team and real-robot data sources checked **2026-12-07**; Niantic Spatial and Twelve Labs checked **2026-12-14**.
 
 **Evaluation tip.** When reviewing a result, look for a public task description, evaluation protocol, trial counts and failure examples. Distinguish a recorded demonstration from an independently repeatable test.
 
 ## Contents
 
-- [Industry and open robotics research teams](#industry-and-open-robotics-research-teams) — 12
+- [Industry and open robotics research teams](#industry-and-open-robotics-research-teams) — 13
 - [University labs, groups and centers](#university-labs-groups-and-centers) — 46
   - [North America](#north-america) · [Europe](#europe) · [East Asia](#east-asia)
   - [South and Southeast Asia](#south-and-southeast-asia) · [Oceania](#oceania)
@@ -61,6 +61,7 @@ made. [Source notes](#source-notes) describe specific limitations.
 | [OpenAI Robotics](<https://openai.com/>) | OpenAI | General-purpose robotics across model and control stacks. ([overview](<https://openai.com/careers/control-systems-software-engineer-robotics-san-francisco/>)) | Track the stated general-purpose objective and the interface from high-level models to actuators. |
 | [SenseNova robotics](https://github.com/OpenSenseNova/SenseNova-RoboRSI) | SenseTime / OpenSenseNova | Robot-agent models and a public execution/evaluation framework. ([overview](https://github.com/OpenSenseNova/SenseNova-RoboRSI)) | Distinguish VLM reasoning, action tools and reusable experience when assessing improvement. |
 | [Toyota Research Institute — robotics](<https://www.tri.global/>) | Toyota Research Institute | Robot manipulation, behavior learning and general-purpose robots. ([overview](<https://www.tri.global/our-work/robotics>)) | Track manipulation learning and the path from collected experience to reusable behaviors. |
+| [Twelve Labs](<https://www.twelvelabs.io/>) | Video understanding company / research team | Marengo video search and curation; Pegasus timestamped action, hand and object labeling for egocentric robotics footage. ([overview](<https://www.twelvelabs.io/solutions/physical-ai>)) | Study video selection and structured annotations as inputs to robot learning; evaluate downstream policy gains separately. |
 
 ## University labs, groups and centers
 
@@ -232,7 +233,8 @@ specialist autonomy also matter to the broader robotics ecosystem.
 The baseline sources were screened on **2026-12-02**; the Boden AI, Noematrix and
 SenseNova entries were checked against their linked primary sources on
 **2026-12-07**. Niantic Spatial's homepage, research listing and embodied AI
-overview were checked on **2026-12-14**. Sources were read at the overview or
+overview, and Twelve Labs' homepage and Physical AI overview, were checked on
+**2026-12-14**. Sources were read at the overview or
 excerpt level indicated
 in each row. This is not a full review of every paper, codebase, dataset or
 license, and it does not independently confirm deployment or marketing claims.
@@ -263,6 +265,10 @@ available. A source review date is not its publication date.
   that all related training assets are publicly available.
 - **ANYbotics:** selected official product passages describe inspection autonomy.
   They do not establish general-purpose learning or RSI.
+- **Twelve Labs:** the official Physical AI overview describes video curation and
+  labeling services. Its reported video-understanding scores are company results;
+  this review does not establish improved robot-policy performance or open access
+  to model weights or training data.
 
 ## Contributing
 
