@@ -7,13 +7,13 @@ robotics companies**. Topics include robot learning, generalist policies,
 recursive self-improvement (RSI), perception, manipulation, locomotion and
 real-world autonomy across tasks, environments and robot bodies.
 
-**108 entries.** Baseline source review: **2026-12-02**; selected research-team and real-robot data sources checked **2026-12-07**.
+**109 entries.** Baseline source review: **2026-12-02**; selected research-team and real-robot data sources checked **2026-12-07**; Niantic Spatial checked **2026-12-14**.
 
 **Evaluation tip.** When reviewing a result, look for a public task description, evaluation protocol, trial counts and failure examples. Distinguish a recorded demonstration from an independently repeatable test.
 
 ## Contents
 
-- [Industry and open robotics research teams](#industry-and-open-robotics-research-teams) — 11
+- [Industry and open robotics research teams](#industry-and-open-robotics-research-teams) — 12
 - [University labs, groups and centers](#university-labs-groups-and-centers) — 46
   - [North America](#north-america) · [Europe](#europe) · [East Asia](#east-asia)
   - [South and Southeast Asia](#south-and-southeast-asia) · [Oceania](#oceania)
@@ -55,6 +55,7 @@ made. [Source notes](#source-notes) describe specific limitations.
 | [Google DeepMind Robotics](<https://deepmind.google/models/gemini-robotics/>) | Google DeepMind | Embodied reasoning and vision-language-action models. ([overview](<https://deepmind.google/models/gemini-robotics/>)) | Study reasoning/action separation, generalization and adaptation across robot platforms. |
 | [Hugging Face Robotics / LeRobot](<https://huggingface.co/lerobot>) | Hugging Face | Open robot learning software, models and datasets. ([overview](<https://huggingface.co/lerobot>)) | A practical source of interoperable training components and public data. |
 | [Meta FAIR — embodied learning and world models](<https://ai.meta.com/research/>) | Meta | Predictive world representations and embodied learning. ([overview](<https://ai.meta.com/blog/v-jepa-2-world-model-benchmarks/>)) | Study reusable predictive representations for planning and adaptation. |
+| [Niantic Spatial](<https://nianticspatial.com/>) | Spatial AI company / research team | Spatial reconstruction, visual localization and real-to-sim environments for robot training and evaluation. ([overview](<https://nianticspatial.com/embodied-ai>); [research](<https://nianticspatial.com/research>)) | Study captured environments, aligned collision geometry and visual representations for policy transfer to real deployment sites. |
 | [Noematrix Lab](https://lab.noematrix.ai/) | Noematrix research team | Robot-agent skill libraries, execution feedback and targeted skill repair. ([overview](https://lab.noematrix.ai/blog/2-roborsi/)) | Examine whether retained execution knowledge improves later tasks under a fixed evaluation budget. |
 | [NVIDIA GEAR](<https://research.nvidia.com/labs/gear/>) | NVIDIA | Generalist embodied agents, robot foundation models and simulation. ([overview](<https://research.nvidia.com/labs/gear/>)) | Reuse research on generalist policies, training data and simulation-based learning. |
 | [OpenAI Robotics](<https://openai.com/>) | OpenAI | General-purpose robotics across model and control stacks. ([overview](<https://openai.com/careers/control-systems-software-engineer-robotics-san-francisco/>)) | Track the stated general-purpose objective and the interface from high-level models to actuators. |
@@ -230,7 +231,9 @@ specialist autonomy also matter to the broader robotics ecosystem.
 
 The baseline sources were screened on **2026-12-02**; the Boden AI, Noematrix and
 SenseNova entries were checked against their linked primary sources on
-**2026-12-07**. Sources were read at the overview or excerpt level indicated
+**2026-12-07**. Niantic Spatial's homepage, research listing and embodied AI
+overview were checked on **2026-12-14**. Sources were read at the overview or
+excerpt level indicated
 in each row. This is not a full review of every paper, codebase, dataset or
 license, and it does not independently confirm deployment or marketing claims.
 An access error, empty JavaScript page or bot challenge was not treated as a
