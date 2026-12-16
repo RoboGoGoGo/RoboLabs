@@ -7,7 +7,7 @@ robotics companies**. Topics include robot learning, generalist policies,
 recursive self-improvement (RSI), perception, manipulation, locomotion and
 real-world autonomy across tasks, environments and robot bodies.
 
-**110 entries.** Baseline source review: **2026-12-02**; selected research-team and real-robot data sources checked **2026-12-07**; Niantic Spatial and Twelve Labs checked **2026-12-14**.
+**111 entries.** Baseline source review: **2026-12-02**; selected research-team and real-robot data sources checked **2026-12-07**; Niantic Spatial and Twelve Labs checked **2026-12-14**. Persim Labs checked **2026-12-16**.
 
 **Evaluation tip.** When reviewing a result, look for a public task description, evaluation protocol, trial counts and failure examples. Distinguish a recorded demonstration from an independently repeatable test.
 
@@ -19,7 +19,7 @@ real-world autonomy across tasks, environments and robot bodies.
   - [South and Southeast Asia](#south-and-southeast-asia) · [Oceania](#oceania)
   - [Latin America](#latin-america) · [Africa](#africa)
 - [Research institutes and their robotics programs](#research-institutes-and-their-robotics-programs) — 10
-- [Robotics startups and companies](#robotics-startups-and-companies) — 41
+- [Robotics startups and companies](#robotics-startups-and-companies) — 42
   - [Generalist robot models](#generalist-robot-models)
   - [Humanoid, mobile and research robot platforms](#humanoid-mobile-and-research-robot-platforms)
   - [Manipulation and industrial robot software](#manipulation-and-industrial-robot-software)
@@ -214,6 +214,7 @@ specialist autonomy also matter to the broader robotics ecosystem.
 | [Flexiv](<https://www.flexiv.com/>) | Manipulation | Force-controlled adaptive robot arms and automation. ([overview](<https://www.flexiv.com/>)) | Contact-rich behavior combining perception and force control. |
 | [Intrinsic](<https://www.intrinsic.ai/>) | Industrial robot software | Robot software, skills, Flowstate and ROS-compatible capabilities. ([overview](<https://www.intrinsic.ai/>)) | Composing robot capabilities and connecting learning to industrial systems. |
 | [Mujin](<https://mujin-corp.com/>) | Industrial autonomy | Robot control and intelligent automation for logistics and manufacturing. ([overview](<https://mujin-corp.com/company>)) | Planning and execution across industrial automation workflows. |
+| [Persim Labs](<https://persimlabs.ai/>) | Dexterous manipulation · Redwood City | Human2Sim reconstructs hand and object motion from ordinary video, maps it to a robot hand and trains a controller in simulation. ([overview](<https://persimlabs.ai/blog/announcement/>)) | Compare how much physical calibration each task needs and whether a learned grasp transfers to another hand. |
 | [PickNik Robotics](<https://picknik.ai/>) | Qualcomm | MoveIt Pro, manipulation software, simulation and robot development tools. ([overview](<https://picknik.ai/>)) | Bridging planning, debugging, teleoperation and learned behaviors. |
 | [Telexistence](<https://tx-inc.com/en/>) | Manipulation | Retail manipulation, teleoperation and learning from remote-operator data. ([overview](<https://tx-inc.com/en/>)) | Using human interventions as experience for increasing autonomy. |
 
@@ -265,6 +266,16 @@ available. A source review date is not its publication date.
   that all related training assets are publicly available.
 - **ANYbotics:** selected official product passages describe inspection autonomy.
   They do not establish general-purpose learning or RSI.
+- **Persim Labs** announced a $12 million seed round on 16 December 2026.
+  We checked its [team page](https://persimlabs.ai/join/), company site and
+  [research preview](https://persimlabs.ai/blog/announcement/#results) that day.
+  In the sorting example, one system chooses a bin and another controls the hand.
+  A correct grasp can still lead to a sorting error, so report both outcomes.
+  The [piano experiment](https://persimlabs.ai/blog/announcement/#closing-loop)
+  counts missed and extra notes across five successive versions of a performance.
+  Repeated runs with the final controller would help establish reliability.
+  The company offered a waitlist for its first model and described a dataset
+  as forthcoming.
 - **Twelve Labs:** the official Physical AI overview describes video curation and
   labeling services. Its reported video-understanding scores are company results;
   this review does not establish improved robot-policy performance or open access
